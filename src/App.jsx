@@ -5,15 +5,24 @@ import ContactIndex from "./pages/contact/ContactIndex";
 import RootLayout from "./components/layouts/RootLayout";
 import CustomError from "./components/common/CustomError";
 import LoginIndex from "./pages/login/LoginIndex";
+import MyAccountIndex from "./pages/myaccount/MyAccountIndex";
+import MyAccountLayout from "./components/layouts/MyAccountLayout";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
-    <Route element={<RootLayout/>}>
-      <Route index element={<HomeIndex/>}/>
-      <Route path="/shop" element={<ShopIndex/>}/>
-      <Route path="/contact" element={<ContactIndex/>}/>
-      <Route path="/login" element={<LoginIndex/>}/>
-      <Route path="*" element={<CustomError/>}/>
+    <Route element={<RootLayout />}>
+      <Route index element={<HomeIndex />} />
+      <Route path="/shop" element={<ShopIndex />} />
+      <Route path="/contact" element={<ContactIndex />} />
+      <Route path="/login" element={<LoginIndex />} />
+      <Route element={<MyAccountLayout />}>
+        <Route path="/dashboard" element={"aita dashboard"} />
+        <Route path="/others" element={"aita others"} />
+        <Route path="/downloads" element={"aita downloads"} />
+        <Route path="/address" element={"aita address"} />
+        <Route path="/account-details" element={"aita account details"} />
+      </Route>
+      <Route path="*" element={<CustomError />} />
     </Route>
   ))
 
