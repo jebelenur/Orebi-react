@@ -8,6 +8,7 @@ import LoginIndex from "./pages/login/LoginIndex";
 import MyAccountIndex from "./pages/myaccount/MyAccountIndex";
 import MyAccountLayout from "./components/layouts/MyAccountLayout";
 import DashboardIndex from "./pages/dashboard/DashboardIndex";
+import CartIndex from "./pages/cart/CartIndex";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -15,6 +16,7 @@ const router = createBrowserRouter(
       <Route index element={<HomeIndex />} />
       <Route path="/shop" element={<ShopIndex />} />
       <Route path="/contact" element={<ContactIndex />} />
+      <Route path="/cart" element={<CartIndex />} />
       <Route path="/login" element={<LoginIndex />} />
       <Route element={<MyAccountLayout />}>
         <Route path="/dashboard" element={<DashboardIndex/>} />

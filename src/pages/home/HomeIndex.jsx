@@ -3,6 +3,7 @@ import Container from '../../components/common/Container'
 import Testing from '../../components/testing/Testing'
 import { decrement, increment } from '../../slices/counterSlice'
 import { useDispatch, useSelector } from 'react-redux'
+import SpecialOffer from './SpecialOffer'
 
 const HomeIndex = () => {
 
@@ -15,19 +16,22 @@ const HomeIndex = () => {
   console.log(user)
 
   return (
-    <div>
-      <Container>
-        <div>
-          name: {user.name} <br />
-          class: {user.class} <br />
-          Sign: {user.sunSign}
-        </div>
-        <button onClick={()=>dispatch(decrement())}>decrement</button>
-        <h1>count: {count} </h1>
-        <button onClick={()=>dispatch(increment())}>increment</button>
-        <Testing value={show} changeState={setShow}/>
-      </Container>
-    </div>
+    <>
+      <div>
+        <Container>
+          <div>
+            name: {user.name} <br />
+            class: {user.class} <br />
+            Sign: {user.sunSign}
+          </div>
+          <button onClick={()=>dispatch(decrement())}>decrement</button>
+          <h1>count: {count} </h1>
+          <button onClick={()=>dispatch(increment())}>increment</button>
+          <Testing value={show} changeState={setShow}/>
+        </Container>
+      </div>
+      <SpecialOffer/>
+    </>
   )
 }
 
