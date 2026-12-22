@@ -5,6 +5,7 @@ import { decrement, increment } from '../../slices/counterSlice'
 import { useDispatch, useSelector } from 'react-redux'
 import SpecialOffer from './SpecialOffer'
 import PhoneOffer from './PhoneOffer'
+import NewArrivals from './NewArrivals'
 
 const HomeIndex = () => {
 
@@ -31,8 +32,10 @@ const HomeIndex = () => {
           <Testing value={show} changeState={setShow}/>
         </Container>
       </div>
+      <NewArrivals sectionTitle="New Arrivals"/>
+      <SpecialOffer sectionTitle="Our Bestsellers"/>
       <PhoneOffer/>
-      <SpecialOffer/>
+      <SpecialOffer sectionTitle="Special Offers "/>
     </>
   )
 }
