@@ -4,6 +4,7 @@ import Testing from '../../components/testing/Testing'
 import { decrement, increment } from '../../slices/counterSlice'
 import { useDispatch, useSelector } from 'react-redux'
 import SpecialOffer from './SpecialOffer'
+import PhoneOffer from './PhoneOffer'
 
 const HomeIndex = () => {
 
@@ -30,6 +31,7 @@ const HomeIndex = () => {
           <Testing value={show} changeState={setShow}/>
         </Container>
       </div>
+      <PhoneOffer/>
       <SpecialOffer/>
     </>
   )
